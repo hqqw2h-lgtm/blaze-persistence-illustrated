@@ -1,0 +1,158 @@
+[
+  {
+    "file": "ch00-quickstart.html",
+    "inject": "ch00-quickstart-inject.js",
+    "title": "图解 Blaze · Ch.00 Quick Start — 图解 Blaze-Persistence",
+    "chars": 41992
+  },
+  {
+    "file": "ch01-overview.html",
+    "inject": "ch01-overview-inject.js",
+    "title": "图解 Blaze · Ch.01 全景概览 — 图解 Blaze-Persistence",
+    "chars": 62191
+  },
+  {
+    "file": "ch02-setup.html",
+    "inject": "ch02-setup-inject.js",
+    "title": "图解 Blaze · 第 2 章 · 项目搭建 — 图解 Blaze-Persistence",
+    "chars": 70141
+  },
+  {
+    "file": "ch03-criteria.html",
+    "inject": "ch03-criteria-inject.js",
+    "title": "图解 Blaze · 第 3 章 · CriteriaBuilder 查询引擎 — 图解 Blaze-Persistence",
+    "chars": 108941
+  },
+  {
+    "file": "ch04-entityview.html",
+    "inject": "ch04-entityview-inject.js",
+    "title": "图解 Blaze · 第 4 章 · Entity View 基础 — 图解 Blaze-Persistence",
+    "chars": 86401
+  },
+  {
+    "file": "ch05-advanced-view.html",
+    "inject": "ch05-advanced-view-inject.js",
+    "title": "图解 Blaze · 第 5 章 · 高级 Entity View — 图解 Blaze-Persistence",
+    "chars": 57910
+  },
+  {
+    "file": "ch06-updatable.html",
+    "inject": "ch06-updatable-inject.js",
+    "title": "图解 Blaze · 第 6 章 · 可更新与可创建视图 — 图解 Blaze-Persistence",
+    "chars": 73368
+  },
+  {
+    "file": "ch07-join.html",
+    "inject": "ch07-join-inject.js",
+    "title": "图解 Blaze · 第 7 章 · JOIN 与关联策略 — 图解 Blaze-Persistence",
+    "chars": 71165
+  },
+  {
+    "file": "ch08-cte.html",
+    "inject": "ch08-cte-inject.js",
+    "title": "图解 Blaze · 第 8 章 · CTE 与集合操作 — 图解 Blaze-Persistence",
+    "chars": 55602
+  },
+  {
+    "file": "ch09-window.html",
+    "inject": "ch09-window-inject.js",
+    "title": "图解 Blaze · 第 9 章 · 窗口函数与高级表达式 — 图解 Blaze-Persistence",
+    "chars": 73188
+  },
+  {
+    "file": "ch10-pagination.html",
+    "inject": "ch10-pagination-inject.js",
+    "title": "图解 Blaze · 第 10 章 · 分页 — 图解 Blaze-Persistence",
+    "chars": 76866
+  },
+  {
+    "file": "ch11-dml.html",
+    "inject": "ch11-dml-inject.js",
+    "title": "图解 Blaze · Ch.11 批量 DML — 图解 Blaze-Persistence",
+    "chars": 58643
+  },
+  {
+    "file": "ch12-spring.html",
+    "inject": "ch12-spring-inject.js",
+    "title": "图解 Blaze · 第 12 章 · Spring Data 集成 — 图解 Blaze-Persistence",
+    "chars": 89587
+  },
+  {
+    "file": "ch13-bestpractice.html",
+    "inject": "ch13-bestpractice-inject.js",
+    "title": "图解 Blaze · 第 13 章 · 性能调优、陷阱与最佳实践 — 图解 Blaze-Persistence",
+    "chars": 82820
+  },
+  {
+    "file": "ch14-rendering.html",
+    "inject": "ch14-rendering-inject.js",
+    "title": "图解 Blaze · 第 14 章 · JPQL 渲染管线 — 图解 Blaze-Persistence",
+    "chars": 98219
+  },
+  {
+    "file": "ch15-provider.html",
+    "inject": "ch15-provider-inject.js",
+    "title": "图解 Blaze · 第 15 章 · JPA Provider 深度集成 — 图解 Blaze-Persistence",
+    "chars": 68011
+  },
+  {
+    "file": "ch16-proxy.html",
+    "inject": "ch16-proxy-inject.js",
+    "title": "图解 Blaze · 第 16 章 · Entity View 代理生成 — 图解 Blaze-Persistence",
+    "chars": 69920
+  },
+  {
+    "file": "ch17-graphql.html",
+    "inject": "ch17-graphql-inject.js",
+    "title": "图解 Blaze · 第 17 章 · GraphQL 集成 — 图解 Blaze-Persistence",
+    "chars": 68937
+  },
+  {
+    "file": "ch18-quarkus.html",
+    "inject": "ch18-quarkus-inject.js",
+    "title": "图解 Blaze · 第 18 章 · Quarkus 与 GraalVM 原生编译 — 图解 Blaze-Persistence",
+    "chars": 78015
+  },
+  {
+    "file": "ch19-codepath.html",
+    "inject": "ch19-codepath-inject.js",
+    "title": "图解 Blaze · 第 19 章 · 代码到 SQL 全路径追踪 — 图解 Blaze-Persistence",
+    "chars": 119606
+  },
+  {
+    "file": "ch20-extension.html",
+    "inject": "ch20-extension-inject.js",
+    "title": "图解 Blaze · 第 20 章 · 扩展体系与框架自用机制 — 图解 Blaze-Persistence",
+    "chars": 107554
+  },
+  {
+    "file": "ch21-optimization.html",
+    "inject": "ch21-optimization-inject.js",
+    "title": "图解 Blaze · 第 21 章 · SQL 优化与实战模式 — 图解 Blaze-Persistence",
+    "chars": 85476
+  },
+  {
+    "file": "ch22-crud-setup.html",
+    "inject": "ch22-crud-setup-inject.js",
+    "title": "图解 Blaze · 第 22 章 · Spring Boot + Blaze-Persistence 实战：项目搭建与基础 CRUD — 图解 Blaze-Persistence",
+    "chars": 121875
+  },
+  {
+    "file": "ch23-crud-advanced.html",
+    "inject": "ch23-crud-advanced-inject.js",
+    "title": "图解 Blaze · 第 23 章 · 高级查询与自定义函数 — 图解 Blaze-Persistence",
+    "chars": 121930
+  },
+  {
+    "file": "ch24-crud-production.html",
+    "inject": "ch24-crud-production-inject.js",
+    "title": "图解 Blaze · 第 24 章 · 生产级特性与最佳实践 — 图解 Blaze-Persistence",
+    "chars": 112931
+  },
+  {
+    "file": "ch25-references.html",
+    "inject": "ch25-references-inject.js",
+    "title": "图解 Blaze · Ch.25 论文与延伸阅读 — 图解 Blaze-Persistence",
+    "chars": 42105
+  }
+]
